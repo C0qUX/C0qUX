@@ -10,7 +10,7 @@
   <clipPath id="bar"><rect x="30" y="62" width="310" height="8" rx="4"/></clipPath>
   <g clip-path="url(#bar)">
     <rect x="30" y="62" width="310" height="8" fill="#21262D"/>
-    <rect x="30" y="62" width="135.45" height="8" fill="#3178c6" /><rect x="165.4541272221752" y="62" width="84.02" height="8" fill="#A97BFF" /><rect x="249.47370801588744" y="62" width="31.24" height="8" fill="#f1e05a" /><rect x="280.7124917374142" y="62" width="27.99" height="8" fill="#663399" /><rect x="308.70232657615895" y="62" width="17.44" height="8" fill="#3572A5" /><rect x="326.1422915809178" y="62" width="13.86" height="8" fill="#7355dd" />
+    <rect x="30" y="62" width="135.43" height="8" fill="#3178c6" /><rect x="165.42936271982697" y="62" width="84.00" height="8" fill="#A97BFF" /><rect x="249.433582570698" y="62" width="31.23" height="8" fill="#f1e05a" /><rect x="280.66665503817376" y="62" width="27.98" height="8" fill="#663399" /><rect x="308.65137261438235" y="62" width="17.49" height="8" fill="#3572A5" /><rect x="326.1448251268474" y="62" width="13.86" height="8" fill="#7355dd" />
   </g>
   
         <circle cx="30" cy="96" r="5" fill="#3178c6"/>
@@ -22,7 +22,7 @@
         <circle cx="200" cy="121" r="5" fill="#663399"/>
         <text x="214" y="125" class="legend">CSS (9.03%)</text>
         <circle cx="30" cy="146" r="5" fill="#3572A5"/>
-        <text x="44" y="150" class="legend">Python (5.63%)</text>
+        <text x="44" y="150" class="legend">Python (5.64%)</text>
         <circle cx="200" cy="146" r="5" fill="#7355dd"/>
         <text x="214" y="150" class="legend">C# (4.47%)</text>
 </svg>
